@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "creeping_dread",
+	"version": "${version}",
+	"name": "Creeping Dread",
+	"description": "This is an example description! Tell everyone what your mod is about!",
+	"authors": [
+		"Vi"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/creeping_dread/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.vailati.creeping_dread.CreepingDread"
+		],
+		"client": [
+			"dev.vailati.creeping_dread.CreepingDreadClient"
+		]
+	},
+	"mixins": [
+		"creeping_dread.mixins.json",
+		{
+			"config": "creeping_dread.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
